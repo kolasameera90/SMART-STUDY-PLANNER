@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ | Smart Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="faq">
+
+<header class="site-header">
+  <a class="brand" href="index.html">StudyPlanner</a>
+  <button id="menuBtn" class="menu-toggle" aria-label="Open navigation menu">☰</button>
+  <nav id="navMenu" class="site-nav">
+    <a href="index.html">Home</a>
+    <a href="todo.html">To-Do</a>
+    <a href="timer.html">Pomodoro</a>
+    <a href="notes.html">Notes</a>
+    <a href="faq.html" class="active">FAQ</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <button id="themeBtn" class="theme-toggle" aria-label="Toggle color theme">🌙</button>
+</header>
+<div id="scrollProgress" class="scroll-progress"></div>
+
+<main class="page-main">
+  <section class="page-intro">
+    <span class="eyebrow">Study planner help</span>
+    <h1>Frequently Asked Questions</h1>
+    <p>Find quick answers for planning tasks, saving notes, using the timer, and managing your study workflow.</p>
+  </section>
+
+  <section class="page-card dashboard-card">
+    <ul class="accordion-list">
+      <li class="accordion-item">
+        <div class="faq-question">
+          <strong>How do I save my notes?</strong>
+          <span>+</span>
+        </div>
+        <p class="faq-answer">Write your notes in the Notes page and click "Save Notes". Your text is stored locally in the browser so it remains available on return visits.</p>
+      </li>
+      <li class="accordion-item">
+        <div class="faq-question">
+          <strong>Can I reorder tasks?</strong>
+          <span>+</span>
+        </div>
+        <p class="faq-answer">Yes. On the To-Do page, drag tasks to rearrange them. Completed tasks can also be marked and removed using the action buttons.</p>
+      </li>
+      <li class="accordion-item">
+        <div class="faq-question">
+          <strong>What is the Pomodoro timer for?</strong>
+          <span>+</span>
+        </div>
+        <p class="faq-answer">The Pomodoro timer helps you study in focused 25-minute sessions. Use Start, Pause, and Reset to control your workflow and track completed sessions.</p>
+      </li>
+      <li class="accordion-item">
+        <div class="faq-question">
+          <strong>How do I switch themes?</strong>
+          <span>+</span>
+        </div>
+        <p class="faq-answer">Click the moon/sun icon in the site header to toggle between light and dark mode. Your preferred theme is saved automatically.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="page-actions">
+    <button class="btn btn-secondary open-modal">Show Study Tip</button>
+  </section>
+
+  <section class="feature-cards">
+    <a href="todo.html" class="feature-card">
+      <h3>To-Do</h3>
+      <p>Build your study task list with drag-and-drop support.</p>
+    </a>
+    <a href="timer.html" class="feature-card">
+      <h3>Pomodoro</h3>
+      <p>Focus with timed study sessions and tracked completion.</p>
+    </a>
+  </section>
+</main>
+
+<button id="topBtn" class="top-btn" aria-label="Scroll to top">⬆</button>
+
+<div id="modal" class="modal" aria-hidden="true">
+  <div class="modal-content">
+    <span id="closeModal" class="modal-close" aria-label="Close reminder">×</span>
+    <h2>Study Tip</h2>
+    <p>Break down larger topics into short review sessions to keep your learning consistent.</p>
+  </div>
+</div>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+
+<header class="site-header">
+  <a class="brand" href="index.html">SMART STUDY PLANNER</a>
+  <button id="menuBtn" class="menu-toggle" aria-label="Open navigation menu">☰</button>
+  <nav id="navMenu" class="site-nav">
+    <a href="index.html" class="active">Home</a>
+    <a href="todo.html">To-Do</a>
+    <a href="timer.html">Pomodoro</a>
+    <a href="notes.html">Notes</a>
+    <a href="faq.html">FAQ</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <button id="themeBtn" class="theme-toggle" aria-label="Toggle color theme">🌙</button>
+</header>
+
+<main class="page-main">
+  <section class="home-hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-copy">
+      <span class="eyebrow">Smart Study Planner</span>
+      <h1>Smart Study Planner</h1>
+      <p>Plan Smarter, Study Better, Achieve More</p>
+      <div class="hero-actions">
+        <a href="todo.html" id="getStartedBtn" class="btn btn-primary">Get Started</a>
+        <button id="exploreFeaturesBtn" class="btn btn-secondary">Explore Features</button>
+      </div>
+      <div class="hero-pill">
+        <div class="hero-pill-item">
+          <strong>Modern student workflow</strong>
+          <span>Stay organized with tasks, notes, and focused sessions.</span>
+        </div>
+        <div class="hero-pill-item">
+          <strong>Built for productivity</strong>
+          <span>Track habits, schedule study blocks, and review progress.</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="images/study-girl.png" alt="Study Girl">
+    </div>
+  </section>
+  <section id="features" class="page-card tabs-card">
+
+  <section class="page-card tabs-card">
+    <div class="tab-pill">
+      <button class="tab-btn active" data-tab="planner">Planner</button>
+      <button class="tab-btn" data-tab="focus">Focus</button>
+      <button class="tab-btn" data-tab="review">Review</button>
+    </div>
+    <div class="tab-panels">
+      <div class="tab-panel active" data-panel="planner">
+        <h2>Plan your day</h2>
+        <p>Set study priorities, reorder tasks, and keep your notes ready for review.</p>
+      </div>
+      <div class="tab-panel" data-panel="focus">
+        <h2>Stay in flow</h2>
+        <p>Use the Pomodoro timer and quick focus cards to lock in productive study sessions.</p>
+      </div>
+      <div class="tab-panel" data-panel="review">
+        <h2>Review progress</h2>
+        <p>Check completed tasks, saved notes, and session streaks in one place.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="counter-grid">
+    <article class="counter-card">
+      <span class="counter-value" data-target="128">0</span>
+      <p>Tasks Completed</p>
+    </article>
+    <article class="counter-card">
+      <span class="counter-value" data-target="75">0</span>
+      <p>Study Hours</p>
+    </article>
+    <article class="counter-card">
+      <span class="counter-value" data-target="54">0</span>
+      <p>Notes Created</p>
+    </article>
+  </section>
+
+</main>
+
+<button id="topBtn" class="top-btn" aria-label="Scroll to top">⬆</button>
+
+<div id="modal" class="modal" aria-hidden="true">
+  <div class="modal-content">
+    <span id="closeModal" class="modal-close" aria-label="Close reminder">&times;</span>
+    <h2>Study Reminder</h2>
+    <p>Remember to take short breaks and keep your study sessions focused.</p>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p>&copy; 2026 Smart Study Planner. All rights reserved.</p>
+    <nav class="footer-nav">
+      <a href="index.html">Home</a>
+      <a href="todo.html">To-Do</a>
+      <a href="timer.html">Pomodoro</a>
+      <a href="notes.html">Notes</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>

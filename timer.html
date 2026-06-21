@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pomodoro Timer | Smart Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="timer">
+
+<header class="site-header">
+  <a class="brand" href="index.html">StudyPlanner</a>
+  <button id="menuBtn" class="menu-toggle" aria-label="Open navigation menu">☰</button>
+  <nav id="navMenu" class="site-nav">
+    <a href="index.html">Home</a>
+    <a href="todo.html">To-Do</a>
+    <a href="timer.html" class="active">Pomodoro</a>
+    <a href="notes.html">Notes</a>
+    <a href="faq.html">FAQ</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <button id="themeBtn" class="theme-toggle" aria-label="Toggle color theme">🌙</button>
+</header>
+<div id="scrollProgress" class="scroll-progress"></div>
+
+<main class="page-main">
+  <section class="page-intro">
+    <span class="eyebrow">Stay focused</span>
+    <h1>Pomodoro Timer</h1>
+    <p>Use the 25-minute study flow with pause, reset, and session tracking.</p>
+  </section>
+
+  <section class="dashboard-card page-card timer-card">
+    <div class="timer-display">
+      <strong id="timeDisplay">25:00</strong>
+      <span id="timerStatus">Ready to start your first session.</span>
+    </div>
+    <div class="control-row timer-controls">
+      <button id="startTimerBtn" class="btn btn-primary">Start</button>
+      <button id="pauseTimerBtn" class="btn btn-secondary">Pause</button>
+      <button id="resetTimerBtn" class="btn btn-tertiary">Reset</button>
+    </div>
+    <p class="small-note">Completed sessions: <span id="sessionCount">0</span></p>
+  </section>
+
+  <section class="page-actions">
+    <button class="btn btn-secondary open-modal">Show Study Tip</button>
+  </section>
+
+  <section class="feature-cards">
+    <a href="todo.html" class="feature-card">
+      <h3>To-Do List</h3>
+      <p>Keep your tasks aligned with your study sessions.</p>
+    </a>
+    <a href="notes.html" class="feature-card">
+      <h3>Notes</h3>
+      <p>Capture key ideas and review later.</p>
+    </a>
+  </section>
+</main>
+
+<button id="topBtn" class="top-btn" aria-label="Scroll to top">⬆</button>
+
+<div id="modal" class="modal" aria-hidden="true">
+  <div class="modal-content">
+    <span id="closeModal" class="modal-close" aria-label="Close reminder">&times;</span>
+    <h2>Reminder</h2>
+    <p>Remember to stretch and hydrate for better concentration.</p>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p>&copy; 2026 Smart Study Planner. All rights reserved.</p>
+    <nav class="footer-nav">
+      <a href="index.html">Home</a>
+      <a href="todo.html">To-Do</a>
+      <a href="timer.html">Pomodoro</a>
+      <a href="notes.html">Notes</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>

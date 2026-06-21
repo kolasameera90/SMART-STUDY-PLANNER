@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List | Smart Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="todo">
+
+<header class="site-header">
+  <a class="brand" href="index.html">smart study planner</a>
+  <button id="menuBtn" class="menu-toggle" aria-label="Open navigation menu">☰</button>
+  <nav id="navMenu" class="site-nav">
+    <a href="index.html">Home</a>
+    <a href="todo.html" class="active">To-Do</a>
+    <a href="timer.html">Pomodoro</a>
+    <a href="notes.html">Notes</a>   
+     <a href="faq.html">FAQ</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <button id="themeBtn" class="theme-toggle" aria-label="Toggle color theme">🌙</button>
+</header>
+<div id="scrollProgress" class="scroll-progress"></div>
+
+<main class="page-main">
+  <section class="page-intro">
+    <span class="eyebrow">Organize your study plan</span>
+    <h1>To-Do List</h1>
+    <p>Add, complete, reorder, and time your study tasks for a smoother routine.</p>
+  </section>
+
+  <section class="dashboard-card page-card">
+    <div class="task-panel">
+      <div class="task-header">
+        <div class="task-meta">
+          <p class="task-label">Add a task and stay focused.</p>
+          <p class="task-note">Search, complete, and manage tasks with instant browser saving.</p>
+        </div>
+        <div class="task-stats">
+          <div>
+            <strong id="taskCount">0</strong>
+            <span>Total Tasks</span>
+          </div>
+          <div>
+            <strong id="completedCount">0</strong>
+            <span>Completed</span>
+          </div>
+        </div>
+      </div>
+      <div class="control-row task-controls">
+        <input id="taskInput" type="text" placeholder="Add a new study task" autocomplete="off">
+        <button id="addTaskBtn" class="btn btn-primary">Add Task</button>
+      </div>
+      <div class="control-row search-row">
+        <input id="searchInput" type="search" placeholder="Search tasks..." autocomplete="off">
+      </div>
+      <ul id="taskList" class="task-list"></ul>
+      <p id="taskMessage" class="small-note">Tasks are saved automatically in your browser.</p>
+    </div>
+  </section>
+
+  <section class="page-actions">
+    <button class="btn btn-secondary open-modal">Show Study Tip</button>
+  </section>
+
+  <section class="feature-cards">
+    <a href="timer.html" class="feature-card">
+      <h3>Pomodoro Timer</h3>
+      <p>Power through tasks with focused work sessions.</p>
+    </a>
+    <a href="notes.html" class="feature-card">
+      <h3>Notes</h3>
+      <p>Keep your study notes close to each task.</p>
+    </a>
+  </section>
+</main>
+
+<button id="topBtn" class="top-btn" aria-label="Scroll to top">⬆</button>
+
+<div id="modal" class="modal" aria-hidden="true">
+  <div class="modal-content">
+    <span id="closeModal" class="modal-close" aria-label="Close reminder">&times;</span>
+    <h2>Reminder</h2>
+    <p>Take a short break after every Pomodoro session.</p>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p>&copy; 2026 Smart Study Planner. All rights reserved.</p>
+    <nav class="footer-nav">
+      <a href="index.html">Home</a>
+      <a href="todo.html">To-Do</a>
+      <a href="timer.html">Pomodoro</a>
+      <a href="notes.html">Notes</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notes | Smart Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="notes">
+
+<header class="site-header">
+  <a class="brand" href="index.html">StudyPlanner</a>
+  <button id="menuBtn" class="menu-toggle" aria-label="Open navigation menu">☰</button>
+  <nav id="navMenu" class="site-nav">
+    <a href="index.html">Home</a>
+    <a href="todo.html">To-Do</a>
+    <a href="timer.html">Pomodoro</a>
+    <a href="notes.html" class="active">Notes</a>
+    <a href="faq.html">FAQ</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <button id="themeBtn" class="theme-toggle" aria-label="Toggle color theme">🌙</button>
+</header>
+<div id="scrollProgress" class="scroll-progress"></div>
+
+<main class="page-main">
+  <section class="page-intro">
+    <span class="eyebrow">Save your study ideas</span>
+    <h1>Notes</h1>
+    <p>Type, save, and revisit notes with browser persistence.</p>
+  </section>
+
+  <section class="dashboard-card page-card">
+    <textarea id="notesArea" class="notes-field" rows="12" placeholder="Write your study notes here..."></textarea>
+    <button id="saveNotesBtn" class="btn btn-primary">Save Notes</button>
+    <p id="notesMessage" class="message"></p>
+  </section>
+
+  <section class="page-actions">
+    <button class="btn btn-secondary open-modal">Show Study Tip</button>
+  </section>
+
+  <section class="feature-cards">
+    <a href="todo.html" class="feature-card">
+      <h3>To-Do List</h3>
+      <p>Keep your tasks visible while you write notes.</p>
+    </a>
+    <a href="contact.html" class="feature-card">
+      <h3>Contact</h3>
+      <p>Send feedback or schedule study groups.</p>
+    </a>
+  </section>
+</main>
+
+<button id="topBtn" class="top-btn" aria-label="Scroll to top">⬆</button>
+
+<div id="modal" class="modal" aria-hidden="true">
+  <div class="modal-content">
+    <span id="closeModal" class="modal-close" aria-label="Close reminder">&times;</span>
+    <h2>Reminder</h2>
+    <p>Review your notes after each study session to improve memory.</p>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p>&copy; 2026 Smart Study Planner. All rights reserved.</p>
+    <nav class="footer-nav">
+      <a href="index.html">Home</a>
+      <a href="todo.html">To-Do</a>
+      <a href="timer.html">Pomodoro</a>
+      <a href="notes.html">Notes</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>

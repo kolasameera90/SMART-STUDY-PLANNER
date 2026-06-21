@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Smart Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="contact">
+
+<header class="site-header">
+  <a class="brand" href="index.html">StudyPlanner</a>
+  <button id="menuBtn" class="menu-toggle" aria-label="Open navigation menu">☰</button>
+  <nav id="navMenu" class="site-nav">
+    <a href="index.html">Home</a>
+    <a href="todo.html">To-Do</a>
+    <a href="timer.html">Pomodoro</a>
+    <a href="notes.html">Notes</a>
+    <a href="faq.html">FAQ</a>
+    <a href="contact.html" class="active">Contact</a>
+  </nav>
+  <button id="themeBtn" class="theme-toggle" aria-label="Toggle color theme">🌙</button>
+</header>
+<div id="scrollProgress" class="scroll-progress"></div>
+
+<main class="page-main">
+  <section class="page-intro">
+    <span class="eyebrow">Reach out</span>
+    <h1>Contact Form</h1>
+    <p>Send a message or sign up to strengthen your study routine.</p>
+  </section>
+
+  <section class="dashboard-card page-card contact-card">
+    <form id="contactForm" class="contact-form">
+      <input id="nameInput" type="text" placeholder="Name" autocomplete="name">
+      <input id="emailInput" type="email" placeholder="Email" autocomplete="email">
+      <input id="phoneInput" type="tel" placeholder="Phone Number" autocomplete="tel">
+      <input id="passwordInput" type="password" placeholder="Password" autocomplete="new-password">
+      <textarea id="messageInput" rows="6" placeholder="Your message"></textarea>
+      <div class="validation-list">
+        <p id="nameFeedback" class="validation-note"></p>
+        <p id="emailFeedback" class="validation-note"></p>
+        <p id="phoneFeedback" class="validation-note"></p>
+        <p id="passwordFeedback" class="validation-note"></p>
+      </div>
+      <button type="submit" class="btn btn-primary">Send Message</button>
+      <p id="contactMsg" class="message"></p>
+    </form>
+  </section>
+
+  <section class="page-actions">
+    <button class="btn btn-secondary open-modal">Show Study Tip</button>
+  </section>
+
+  <section class="feature-cards">
+    <a href="notes.html" class="feature-card">
+      <h3>Notes</h3>
+      <p>Summarize the message points for later.</p>
+    </a>
+    <a href="todo.html" class="feature-card">
+      <h3>To-Do</h3>
+      <p>Plan tasks from your conversations and feedback.</p>
+    </a>
+  </section>
+</main>
+
+<button id="topBtn" class="top-btn" aria-label="Scroll to top">⬆</button>
+
+<div id="modal" class="modal" aria-hidden="true">
+  <div class="modal-content">
+    <span id="closeModal" class="modal-close" aria-label="Close reminder">&times;</span>
+    <h2>Reminder</h2>
+    <p>Double-check your details before sending your message.</p>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p>&copy; 2026 Smart Study Planner. All rights reserved.</p>
+    <nav class="footer-nav">
+      <a href="index.html">Home</a>
+      <a href="todo.html">To-Do</a>
+      <a href="timer.html">Pomodoro</a>
+      <a href="notes.html">Notes</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>
